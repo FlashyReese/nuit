@@ -23,14 +23,14 @@ iconFile = "assets/nuit/nuit_logo.png"
 [[dependencies.nuit]]
 modId = "neoforge"
 type = "required"
-versionRange = "[26.3.0,26.4.0)"
+versionRange = "[26.4.0.0-beta,26.5)"
 ordering = "NONE"
 side = "BOTH"
 
 [[dependencies.nuit]]
 modId = "minecraft"
 type = "required"
-versionRange = "[26.3.0,26.4.0)"
+versionRange = "[26.4,26.5)"
 ordering = "NONE"
 side = "BOTH"
 
