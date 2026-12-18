@@ -1,0 +1,8 @@
+{
+  "key.category.nuit.nuit": "Nuit",
+  "key.nuit.toggle": "Aktifkan / nonaktifkan Nuit",
+  "nuit.message.enabled": "Nuit diaktifkan!",
+  "nuit.message.disabled": "Nuit dinonaktifkan!",
+  "key.nuit.toggle.debug_hud": "Aktifkan / nonaktifkan Hud Debug",
+  "key.nuit.toggle.debug_screen": "Aktifkan / nonaktifkan Layar Debug"
+}
