@@ -16,7 +16,7 @@ public class InterpolatedSample {
     }
 
     public double interpolate(float tickDelta) {
-        return Mth.lerp(tickDelta, this.previousTicks, this.currentTicks);
+        return Mth.lerp((double) tickDelta, this.previousTicks, this.currentTicks);
     }
 
     public long previousTicks() {
